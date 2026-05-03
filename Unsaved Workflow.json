@@ -2,7 +2,7 @@
   "id": "b900ddcf-f7b7-4c12-9c46-3eab4f3d1442",
   "revision": 0,
   "last_node_id": 21,
-  "last_link_id": 103,
+  "last_link_id": 104,
   "nodes": [
     {
       "id": 8,
@@ -122,7 +122,7 @@
           "name": "image1",
           "shape": 7,
           "type": "IMAGE",
-          "link": 101
+          "link": null
         },
         {
           "name": "image2",
@@ -157,7 +157,7 @@
         }
       },
       "widgets_values": [
-        "low quality, blurry face, deformed body, bad anatomy, extra limbs, extra fingers, missing fingers, distorted stairs, flickering, identity change, different outfit, different hairstyle, bad hands, oversaturated, unnatural motion, sudden movement, warped background, duplicate body"
+        "do not change the face, hair, hat, jeans, body shape, hands, or background, no extra objects, no extra text, no distorted shirt, no misplaced graphic"
       ]
     },
     {
@@ -300,7 +300,7 @@
           "dir": 3,
           "name": "image_a",
           "type": "IMAGE",
-          "link": null
+          "link": 104
         },
         {
           "dir": 3,
@@ -420,7 +420,8 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            93
+            93,
+            104
           ]
         },
         {
@@ -632,8 +633,6 @@
           "type": "IMAGE",
           "links": [
             74,
-            101,
-            102,
             103
           ]
         },
@@ -790,13 +789,13 @@
           "name": "image1",
           "shape": 7,
           "type": "IMAGE",
-          "link": 102
+          "link": 89
         },
         {
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 89
+          "link": null
         },
         {
           "name": "image3",
@@ -825,7 +824,7 @@
         }
       },
       "widgets_values": [
-        "put the skull "
+        "add a skull graphic printed on the front of the t-shirt, centered on the chest, preserve the woman, preserve the pose, preserve the jeans, preserve the hat, preserve the background, realistic printed shirt design"
       ]
     }
   ],
@@ -1023,27 +1022,19 @@
       "MASK"
     ],
     [
-      101,
-      2,
-      1,
-      6,
-      2,
-      "IMAGE"
-    ],
-    [
-      102,
-      2,
-      1,
-      5,
-      2,
-      "IMAGE"
-    ],
-    [
       103,
       2,
       1,
       7,
       3,
+      "IMAGE"
+    ],
+    [
+      104,
+      1,
+      0,
+      12,
+      0,
       "IMAGE"
     ]
   ],
